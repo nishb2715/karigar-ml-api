@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: karigar-ml-api
+    env: node
+    region: singapore          # closest to India
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: GROQ_API_KEY
+        sync: false            # you paste this in Render dashboard
+      - key: NODE_ENV
+        value: production
